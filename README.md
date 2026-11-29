@@ -20,4 +20,6 @@ yourtube(coming soon): System One/Decision AI model(Jev/Clef/Gemini Decisions AP
 
 [My Pi Setup](https://github.com/eggmasonvalue/pi-setup) 
 -------
+fun stuff:
+system one model for apple's ios app-library like functionality on steroids
 a bunch of true Material 3 Expressive apps for wellness and utility. linked later
