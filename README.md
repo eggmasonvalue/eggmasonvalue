@@ -8,7 +8,7 @@
 
 [pi-system-prompt-viewer](https://github.com/eggmasonvalue/pi-system-prompt-viewer) - observe exactly what is in your context in pi with a. provider neutral system prompt and tools b. the full LLM provider-specific payload at any point 
 
-tool description and shake extension accomplish similar goals - added later
+tool description and shake extension accomplish similar goals so does toggle skills extension - added later
 
 [jules-autoresearch](https://github.com/eggmasonvalue/jules-autoresearch) - **agent loop engineering** - autoresearch AI agent skill for long-running agent loops delegated to Google Jules coding agent in the cloud
 
