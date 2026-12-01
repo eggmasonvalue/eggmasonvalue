@@ -1,4 +1,4 @@
-Deep in the weeds of **using AI well** — context discipline, composable agent orchestration, domain harnesses, decision models, teaching myself stuff and building personal software I actually use.
+## Deep in the weeds of **using AI well** — context discipline, composable agent orchestration, domain harnesses, decision models, teaching myself stuff and having fun building personal software I actually use.
 
 The **pinned repos below** are the main showcase (agent tooling, harnesses, autonomous loops, MCP, skills and decision-model pipelines). A few more that didn't fit in the 6 slots:
 
@@ -11,5 +11,5 @@ The **pinned repos below** are the main showcase (agent tooling, harnesses, auto
 - **[realme-unlink](https://github.com/eggmasonvalue/realme-unlink)** — Offline, zero-telemetry Material 3 Expressive Android companion for Realme Buds Wireless 5 ANC. Buying cheap hardware subsidized by bloated, spyware-feeling vendor apps and writing your own companion is half the joy of personal software. (see tracky as well - pinned)
 - **[Perspective-Live-Wallpaper](https://github.com/eggmasonvalue/Perspective-Live-Wallpaper)** — Material 3 Expressive Android live wallpaper turning life timelines, deadlines, and Health Connect wellness metrics into geometric grids — built because I couldn't find anything quite like it + who doesn't like doing anything other than the actual desired thing to improve your wellness metrics or touching grass?
 - **[slopstack](https://github.com/eggmasonvalue/slopstack)** — Material 3 Expressive quick-capture scratchpad for Android (Quick Settings / back-tap → dictate/type your thought → copy & return).
-- **[watchpet](https://github.com/eggmasonvalue/watchpet)** — My daily-driver Wear OS watch face: 14 code-drawn pets whose moods track today's pace against your goals, with zero streaks or habit-tracker carryover.
+- **[watchpet](https://github.com/eggmasonvalue/watchpet)** — My daily-driver "live" Wear OS watch face: 14 code-drawn pets whose moods track today's pace against your goals, with zero streaks or habit-tracker carryover.
 - **App Library for Android** *(WIP)* — Automatic iOS App Library-style home-screen folders for Android on steroids, powered by a decision model and local AI.
