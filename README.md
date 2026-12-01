@@ -1,25 +1,15 @@
-## Building for agents
+Deep in the weeds of **using AI well** — context discipline, composable agent orchestration, domain harnesses, decision models, and building personal software I actually use.
 
-[pi-subagent](https://github.com/eggmasonvalue/pi-subagent) - Aims to be the most orchestrator-empowering pi subagent - codemode-first/composable extension, a thin yet capable interface with human and agent observability, steerability and objective + subjective model policy. composability saves costs like crazy lol and if you use it with really frontier models like opus, they come up with wild chains to do things efficiently
+The **pinned repos below** are the main showcase (agent tooling, harnesses, autonomous loops, MCP, and decision-model pipelines). A few more that didn't fit in the 6 slots:
 
-[antigravity-agents](https://github.com/eggmasonvalue/antigravity-agents) - Context-disciplined Google Antigravity (agy) agents (clean - daily driver, bare - worker/CI/automation agent) — 52-77% leaner Turn-0 and bounded through-session context, workflow-first orchestration
+- **[pi-setup](https://github.com/eggmasonvalue/pi-setup)** & **[pi-system-prompt-viewer](https://github.com/eggmasonvalue/pi-system-prompt-viewer)** — My daily-driver [Pi](https://pi.dev) setup and context-management toolkit: live inspection of the exact provider-neutral prompt/tools or raw provider payload (`/system-context`), deterministic compaction without a summarizer model (`shake` + `tool-descriptions`), on-the-fly skill toggling (`toggle-skills`), and prompt-cache TTL tracking.
+- **[reading-freertos-strategically-course](https://github.com/eggmasonvalue/reading-freertos-strategically-course)** ([live site](https://eggmasonvalue.github.io/reading-freertos-strategically-course/)) — Using AI to teach myself senior-engineer software design judgment: a 19-lesson close reading of the FreeRTOS kernel with quizzes and line-numbered source views.
+- **[jev-takes-mauboussin](https://github.com/eggmasonvalue/jev-takes-mauboussin)** — A tongue-in-cheek demo of how *not* to use a classifier: throwing TypeSafe's Jev decision model at Mauboussin's 50-question factual trivia quiz with empty grounding state to prove a point (it still somehow hit 90% accuracy with a +1.4pt calibration gap).
 
-[secstack](https://github.com/eggmasonvalue/secstack) - **Doman specific harness** for full-stack US-listed company research - custom system prompt, tools and a set of composable skills. 7500+ lines within skills yet very thin surface to the agent and active context footprint due to meticulously followed progressive disclosure. Packaged as a antigravity plugin as well
+### Nice things I made for myself (and use daily)
 
-[pi-system-prompt-viewer](https://github.com/eggmasonvalue/pi-system-prompt-viewer) - observe exactly what is in your context in pi with a. provider neutral system prompt and tools b. the full LLM provider-specific payload at any point 
-
-tool description and shake extension accomplish similar goals so does toggle skills extension - added later. bunch of context management stuff really, from pi-setup
-
-[jules-autoresearch](https://github.com/eggmasonvalue/jules-autoresearch) - **agent loop engineering** - autoresearch AI agent skill for long-running agent loops delegated to Google Jules coding agent in the cloud
-
-[tracky](https://github.com/eggmasonvalue/tracky.git) - agent-first smart body scale companion - an MCP server for tracky(Yolanda/Feelfit) smart body scales with an agent skill to interpret that data
-
-yourtube(coming soon): Distraction-free YouTube feed powered by an LLM and System One/Decision AI model. Primary interface: thumbnail-stripped with click-to-LLM-summary. Triage by Decision models
-
-------
-
-[My Pi Setup](https://github.com/eggmasonvalue/pi-setup) 
--------
-fun stuff:
-system one model for apple's ios app-library like functionality on steroids
-a bunch of true Material 3 Expressive apps for wellness and utility. linked later
+- **[realme-unlink](https://github.com/eggmasonvalue/realme-unlink)** — Offline, zero-telemetry Material 3 Expressive Android companion for Realme Buds Wireless 5 ANC. Buying cheap hardware subsidized by bloated, spyware-feeling vendor apps and writing your own companion is half the joy of personal software.
+- **[Perspective-Live-Wallpaper](https://github.com/eggmasonvalue/Perspective-Live-Wallpaper)** — Material 3 Expressive Android live wallpaper turning life timelines, deadlines, and Health Connect wellness metrics into geometric grids — built because I couldn't find anything quite like it.
+- **[slopstack](https://github.com/eggmasonvalue/slopstack)** — Material 3 Expressive quick-capture scratchpad for Android (Quick Settings / back-tap → drop a voice or text thought → copy & return).
+- **[watchpet](https://github.com/eggmasonvalue/watchpet)** — My daily-driver Wear OS watch face: 14 code-drawn pets whose moods track today's pace against your goals, with zero streaks or habit-tracker carryover.
+- **App Library for Android** *(WIP)* — Automatic iOS App Library-style home-screen folders for Android on steroids, powered by a decision model and local AI.
