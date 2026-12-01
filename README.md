@@ -1,6 +1,6 @@
 ## Building for agents
 
-[pi-subagent](https://github.com/eggmasonvalue/pi-subagent) - Aims to be the most orchestrator-empowering pi subagent - codemode-first/composable extension, a thin yet capable interface with human and agent observability, steerability and objective + subjective model policy
+[pi-subagent](https://github.com/eggmasonvalue/pi-subagent) - Aims to be the most orchestrator-empowering pi subagent - codemode-first/composable extension, a thin yet capable interface with human and agent observability, steerability and objective + subjective model policy. composability saves costs like crazy lol and if you use it with really frontier models like opus, they come up with wild chains to do things efficiently
 
 [antigravity-agents](https://github.com/eggmasonvalue/antigravity-agents) - Context-disciplined Google Antigravity (agy) agents (clean - daily driver, bare - worker/CI/automation agent) — 52-77% leaner Turn-0 and bounded through-session context, workflow-first orchestration
 
@@ -8,13 +8,13 @@
 
 [pi-system-prompt-viewer](https://github.com/eggmasonvalue/pi-system-prompt-viewer) - observe exactly what is in your context in pi with a. provider neutral system prompt and tools b. the full LLM provider-specific payload at any point 
 
-tool description and shake extension accomplish similar goals so does toggle skills extension - added later
+tool description and shake extension accomplish similar goals so does toggle skills extension - added later. bunch of context management stuff really, from pi-setup
 
 [jules-autoresearch](https://github.com/eggmasonvalue/jules-autoresearch) - **agent loop engineering** - autoresearch AI agent skill for long-running agent loops delegated to Google Jules coding agent in the cloud
 
 [tracky](https://github.com/eggmasonvalue/tracky.git) - agent-first smart body scale companion - an MCP server for tracky(Yolanda/Feelfit) smart body scales with an agent skill to interpret that data
 
-yourtube(coming soon): System One/Decision AI model(Jev/Clef/Gemini Decisions API) powered distraction free, Ask Gemini-first browser userscript+cloudflare worker for YouTube
+yourtube(coming soon): Distraction-free YouTube feed powered by an LLM and System One/Decision AI model. Primary interface: thumbnail-stripped with click-to-LLM-summary. Triage by Decision models
 
 ------
 
