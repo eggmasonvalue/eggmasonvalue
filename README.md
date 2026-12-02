@@ -4,7 +4,6 @@ The **pinned repos below** are the main showcase (agent tooling, harnesses, auto
 
 - **[pi-setup](https://github.com/eggmasonvalue/pi-setup)** & **[pi-system-prompt-viewer](https://github.com/eggmasonvalue/pi-system-prompt-viewer)** — My daily-driver [Pi](https://pi.dev) setup and context-management toolkit: live inspection of the exact provider-neutral prompt/tools or raw provider payload (`/system-context`), deterministic compaction without a summarizer model (`shake` - enabled by `tool-descriptions` for bash and codemode tools, which also improves human interpretability of complex bashisms agents LOVE to write), on-the-fly skill toggling (`toggle-skills`), and prompt-cache TTL tracking.
 - **[reading-freertos-strategically-course](https://github.com/eggmasonvalue/reading-freertos-strategically-course)** ([live site](https://eggmasonvalue.github.io/reading-freertos-strategically-course/)) — Using AI to teach myself senior-engineer software design judgment: a 19-lesson close reading of the FreeRTOS kernel with quizzes and line-numbered source views.
-- **[jev-takes-mauboussin](https://github.com/eggmasonvalue/jev-takes-mauboussin)** — A tongue-in-cheek demo of how *not* to use a classifier: throwing TypeSafe's Jev decision model at Mauboussin's 50-question factual trivia quiz with empty grounding state to prove a point (it still somehow hit 90% accuracy with a +1.4pt calibration gap).
 
 ### Nice things I made for myself (and use daily)
 
@@ -12,4 +11,4 @@ The **pinned repos below** are the main showcase (agent tooling, harnesses, auto
 - **[Perspective-Live-Wallpaper](https://github.com/eggmasonvalue/Perspective-Live-Wallpaper)** — Material 3 Expressive Android live wallpaper turning life timelines, deadlines, and Health Connect wellness metrics into geometric grids — built because why fix your life for real by a. stop and smell the flowers b. eat clean, lift and sleep well when you can do anything else that makes you feel you are like trying to fix your life?
 - **[slopstack](https://github.com/eggmasonvalue/slopstack)** — Material 3 Expressive quick-capture scratchpad (Hit QS tile/ back-tap → dictate/type your thought → copy & return).
 - **[watchpet](https://github.com/eggmasonvalue/watchpet)** — My daily-driver "live" Wear OS watch face: 14 code-drawn pets whose moods track today's pace against your goals
-- **App Library for Android** *(WIP)* — Automatic iOS App Library-style home-screen folders for Android on steroids, powered by a decision model and local AI.
+- **App Library for Android** *(WIP)* — Automatic iOS App Library-style home-screen folders for Android on steroids, powered by a decision model and local LLM
