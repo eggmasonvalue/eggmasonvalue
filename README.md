@@ -7,9 +7,9 @@ The **pinned repos below** are the main showcase (agent tooling, harnesses, auto
 
 ### Nice things I made for myself (and use daily)
 
-- **[App Library for Android](https://github.com/eggmasonvalue/app-library-for-android)** — AI-powered iOS app-library style adaptive app folders - auto categorisation by Decision Model with conversational editing by Local AI->Decision Model. Folders adapt to any aspect ratio, usage based periodic sorting, multiple widget styles. Material 3 Expressive companion.
+- **[App Library for Android](https://github.com/eggmasonvalue/app-library-for-android)** — AI-powered iOS app-library style adaptive app folders - auto categorisation by Decision Model with conversational editing by Local AI->Decision Model. Folders adapt to any aspect ratio, usage based periodic sorting, multiple widget styles.
 - **[realme-unlink](https://github.com/eggmasonvalue/realme-unlink)** — Offline, zero-telemetry Material 3 Expressive Android companion for Realme Buds Wireless 5 ANC. Buying cheap hardware subsidized by bloated, spyware-feeling vendor apps and writing your own companion is half the joy of personal software.
-- **[Perspective-Live-Wallpaper](https://github.com/eggmasonvalue/Perspective-Live-Wallpaper)** — Material 3 Expressive Android live wallpaper turning life timelines, deadlines, and Health Connect wellness metrics into geometric grids — built because why fix your life for real by a. stop and smell the flowers b. eat clean, lift and sleep well when you can do anything else that makes you feel you are like trying to fix your life?
+- **[Perspective-Live-Wallpaper](https://github.com/eggmasonvalue/Perspective-Live-Wallpaper)** — Turns life timelines, deadlines, and Health Connect wellness metrics into geometric grids. Endless styling.
 - **[watchpet](https://github.com/eggmasonvalue/watchpet)** — My daily-driver "live" Wear OS watch face: 14 animated pets whose moods track today's pace against your goals
 - **[slopstack](https://github.com/eggmasonvalue/slopstack)** — Material 3 Expressive quick-capture scratchpad (Hit QS tile/ back-tap → dictate/type your thought → copy & return).
 
