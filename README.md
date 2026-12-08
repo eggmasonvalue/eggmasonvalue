@@ -10,7 +10,7 @@ The **pinned repos below** are the main showcase (agent tooling, harnesses, auto
 - **[App Library for Android](https://github.com/eggmasonvalue/app-library-for-android)** — AI-powered iOS app-library style adaptive app folders - auto categorization by Decision Model with conversational editing by Local AI->Decision Model. Folders adapt to any aspect ratio, usage based periodic sorting, multiple widget styles.
 - **[Gboard Voice](https://github.com/eggmasonvalue/gboard-voicefirst)** — A new mobile input method paradigm: voice-first keyboard patch for Gboard.
 - **[realme-unlink](https://github.com/eggmasonvalue/realme-unlink)** — Offline, zero-telemetry Material 3 Expressive Android companion for Realme Buds Wireless 5 ANC. Buying cheap hardware subsidized by bloated, spyware-feeling vendor apps and writing your own companion is half the joy of personal software.
-- **[Perspective-Live-Wallpaper](https://github.com/eggmasonvalue/Perspective-Live-Wallpaper)** — Turns life timelines, deadlines, and Health Connect wellness metrics into geometric grids. Endless styling.
+- **[Perspective-Live-Wallpaper](https://eggmasonvalue.github.io/Perspective-Live-Wallpaper/)** — Turns life timelines, deadlines, and Health Connect wellness metrics into geometric grids. Endless styling.
 - **[watchpet](https://github.com/eggmasonvalue/watchpet)** — My daily-driver "live" Wear OS watch face: 14 animated pets whose moods track today's pace against your goals
 - **[slopstack](https://github.com/eggmasonvalue/slopstack)** — Material 3 Expressive quick-capture scratchpad (Hit QS tile/ back-tap → dictate/type your thought → copy & return).
 
